@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deal Drop | Smart Deals & Affiliate Finds</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+}
+
+header {
+    background: #0d1b2a;
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #00b4d8;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #00b4d8;
+}
+
+section {
+    padding: 60px 0;
+}
+
+.hero {
+    background: linear-gradient(to right, #0077b6, #00b4d8);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #0d1b2a;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.btn:hover {
+    background: #03045e;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+footer {
+    background: #0d1b2a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    padding: 12px 20px;
+    background: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #023e8a;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<h1>Deal Drop</h1>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#deals">Deals</a></li>
+<li><a href="#blog">Blog</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section id="home" class="hero">
+<h2>Welcome to Deal Drop</h2>
+<p>Your trusted source for the best online deals & affiliate finds in the USA 🇺🇸</p>
+<a href="#deals" class="btn">Explore Deals</a>
+</section>
+
+<section id="about">
+<div class="container">
+<h2>About Deal Drop</h2>
+<p>
+Deal Drop is dedicated to finding the hottest online deals, trending products,
+and smart shopping tips. We partner with trusted brands to bring you
+carefully curated affiliate recommendations that help you save money.
+</p>
+</div>
+</section>
+
+<section id="deals">
+<div class="container">
+<h2>Featured Deals</h2>
+<div class="cards">
+<div class="card">
+<h3>Smart Home Gadgets</h3>
+<p>Upgrade your home with trending smart devices at unbeatable prices.</p>
+<a href="#" class="btn">View Deal</a>
+</div>
+<div class="card">
+<h3>Fashion Finds</h3>
+<p>Discover stylish outfits and accessories at discounted rates.</p>
+<a href="#" class="btn">Shop Now</a>
+</div>
+<div class="card">
+<h3>Tech Essentials</h3>
+<p>Top-rated tech products and must-have gadgets.</p>
+<a href="#" class="btn">See Offers</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="blog">
+<div class="container">
+<h2>Latest Blog Posts</h2>
+<div class="cards">
+<div class="card">
+<h3>How to Save Money Shopping Online</h3>
+<p>Tips and strategies to maximize savings and cashback offers.</p>
+<a href="#" class="btn">Read More</a>
+</div>
+<div class="card">
+<h3>Top 10 Trending Products This Month</h3>
+<p>Stay ahead with trending products people are buying right now.</p>
+<a href="#" class="btn">Read More</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<h2>Contact Us</h2>
+<p>Have questions or partnership inquiries? Reach out below.</p>
+
+<form onsubmit="return submitForm()">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+<p id="formMessage" style="color: green;"></p>
+
+</div>
+</section>
+
+<footer>
+<p>&copy; 2026 Deal Drop | Affiliate Disclosure: We may earn commissions from purchases made through our links.</p>
+</footer>
+
+<script>
+function submitForm() {
+    document.getElementById("formMessage").innerText = 
+    "Thank you for contacting Deal Drop! We will respond soon.";
+    return false;
+}
+</script>
+
+</body>
+</html>
